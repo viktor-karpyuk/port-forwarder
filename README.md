@@ -77,7 +77,7 @@ After that, use `./gradlew` for everything.
 ## Package (unsigned)
 
 ```sh
-./gradlew jpackage
+rm -rf app/build/jpackage && ./gradlew jpackage
 ```
 
 Artifacts land in `app/build/jpackage/`. macOS `.dmg` and Windows `.msi` are
