@@ -39,7 +39,6 @@ dependencies {
 }
 
 application {
-    mainClass.set("com.kubrik.pfa.Launcher")
 }
 
 tasks.test {
